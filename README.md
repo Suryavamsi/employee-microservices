@@ -82,4 +82,7 @@ cd department-service && mvn spring-boot:run
 | GET    | /api/v1/employees/{id} | Get by ID |
 | PUT    | /api/v1/employees/{id} | Update employee |
 | DELETE | /api/v1/employees/{id} | Delete employee |
+<<<<<<< HEAD
 
+=======
+>>>>>>> 5f36464b82308cdca6b2c14a3c50f49079672bdf
